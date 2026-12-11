@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .profile {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 15px gray;
+        }
+
+        h1 {
+            color: #2874a6;
+        }
+
+        img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #2874a6;
+        }
+
+        h2 {
+            color: #154360;
+        }
+
+        .details {
+            text-align: left;
+            line-height: 2;
+        }
+
+        .skills {
+            background-color: #d6eaf8;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #2874a6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="profile">
+
+    <h1>STUDENT PROFILE</h1>
+
+    <img src="student.jpg" alt="Student Photo">
+
+    <h2>Nithyashree M</h2>
+    <p>Computer Science and Business Systems</p>
+
+    <hr>
+
+    <div class="details">
+        <p><b>Register No:</b> 123456</p>
+        <p><b>College:</b> Ramco Institute of Technology</p>
+        <p><b>Year:</b> II Year</p>
+        <p><b>Email:</b> student@gmail.com</p>
+        <p><b>Phone:</b> 9876543210</p>
+    </div>
+
+    <hr>
+
+    <h2>My Skills</h2>
+    <div class="skills">
+        HTML, C, C++, Java
+    </div>
+
+    <h2>Hobbies</h2>
+    <p>Photography, Video Editing, Listening to Music</p>
+
+    <br>
+
+    <button onclick="alert('Welcome to My Profile!')">
+        View Profile
+    </button>
+
+</div>
+
+</body>
+</html>
